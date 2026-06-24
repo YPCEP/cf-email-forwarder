@@ -1,0 +1,23 @@
+{
+	"name": "cf-email-forwarder",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "node test/test-local.js",
+		"format": "npx prettier -w .",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@types/node": "^26.0.1",
+		"typescript": "^5.5.2",
+		"wrangler": "^4.104.0"
+	},
+	"dependencies": {
+		"aws4fetch": "^1.0.20",
+		"dotenv": "^17.4.2",
+		"prettier": "^3.8.4"
+	}
+}

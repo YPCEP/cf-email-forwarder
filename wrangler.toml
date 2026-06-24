@@ -1,0 +1,4 @@
+[vars]
+S3_REGION = "us-east-005"
+S3_BUCKET = "ypcep-private"
+S3_ENDPOINT = "https://ypcep-private.s3.us-east-005.backblazeb2.com"
